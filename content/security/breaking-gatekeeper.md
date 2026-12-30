@@ -1,5 +1,6 @@
 ---
-title: Running unverified app bundles and executables on macOS
+title: Breaking Gatekeeper
+description: Running unverified app bundles and executables on macOS
 ---
 By default, an app bundle must be:
 1. Code signed by a Developer ID certificate
