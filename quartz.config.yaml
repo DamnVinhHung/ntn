@@ -1,18 +1,18 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Trung tâm lánh nạn của Nông
+  pageTitle: tehc
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   analytics: null
-  locale: vi-VN
-  baseUrl: damnvinhhung.github.io
+  locale: en-US
+  baseUrl: tehc.aulait.org
   ignorePatterns:
     - private
     - templates
     - .obsidian
   theme:
-    fontOrigin: googleFonts
+    fontOrigin: local
     cdnCaching: true
     typography:
       header: Schibsted Grotesk
@@ -197,7 +197,7 @@ plugins:
       priority: 35
       group: toolbar
   - source: "@quartz-community/breadcrumbs"
-    enabled: true
+    enabled: false
     layout:
       position: beforeBody
       priority: 5
@@ -249,7 +249,7 @@ plugins:
       priority: 15
       display: all
   - source: github:quartz-community/tui
-    enabled: true
+    enabled: false
     options: {}
     order: 50
 layout:
