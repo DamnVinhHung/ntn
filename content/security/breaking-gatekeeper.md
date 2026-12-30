@@ -11,7 +11,7 @@ Otherwise, it will be blocked by Gatekeeper.
 ## Short answer
 
 Gatekeeper looks for quarantine extended attributes before any further checks.
-The following command will remove such flags
+The following command will remove such flag and unblock any app.
 ```sh
 xattr -cr /Path/To/Bundle.app
 ```
